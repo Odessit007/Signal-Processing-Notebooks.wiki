@@ -1,5 +1,5 @@
-Go here: https://mybinder.org/
-Set "GitHub repo or URL" equal to
-    https://github.com/Odessit007/Signal-Processing-Notebooks
-Start new terminal and install all the required libraries
-Enjoy :)
+Go here: https://mybinder.org/<br/>
+Set "GitHub repo or URL" equal to<br/>
+    https://github.com/Odessit007/Signal-Processing-Notebooks<br/>
+Start new terminal and install all the required libraries<br/>
+Enjoy :)<br/>
